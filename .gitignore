@@ -1,0 +1,7 @@
+node_modules/
+.vite/
+*.tsbuildinfo
+
+# Local development plugins load their already-built frontend from dist/.
+!dist/
+!dist/**

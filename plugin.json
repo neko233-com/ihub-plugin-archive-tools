@@ -1,0 +1,47 @@
+{
+  "$schema": "https://ihub.dev/schemas/plugin-manifest-v1.json",
+  "schemaVersion": 1,
+  "id": "ihub-plugin-archive-tools",
+  "name": "Archive Tools",
+  "version": "0.1.0",
+  "description": "Create, inspect, and selectively extract only the ZIP files and files you explicitly choose, entirely in the current WebView.",
+  "author": "iHub",
+  "license": "MIT",
+  "repository": "https://github.com/neko233-com/ihub-plugin-archive-tools",
+  "engines": {
+    "ihub": ">=0.1.0",
+    "api": "^1.0.0"
+  },
+  "entry": {
+    "frontend": "dist/index.html"
+  },
+  "activationEvents": [
+    "onCommand:open-archive-tools"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "open-archive-tools",
+        "title": "Open Archive Tools",
+        "subtitle": "Create ZIP files or selectively extract entries from a ZIP you choose",
+        "keywords": [
+          "zip",
+          "archive",
+          "extract",
+          "compress",
+          "unzip",
+          "压缩",
+          "解压",
+          "归档",
+          "文件"
+        ],
+        "execution": "frontend"
+      }
+    ]
+  },
+  "permissions": {},
+  "update": {
+    "channel": "stable",
+    "autoUpdate": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "ihub-plugin-archive-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Consent-first local ZIP creation, inspection, and selective extraction tools for iHub.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "build": "pnpm run check && vite build",
+    "verify": "pnpm run build && node scripts/verify.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "jszip": "3.10.1"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "vite": "8.1.5"
+  },
+  "packageManager": "pnpm@11.9.0"
+}
